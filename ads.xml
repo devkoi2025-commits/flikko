@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        These are all Google's public TEST IDs. They only show test ads and earn nothing.
+        Before release, replace every one with your own from AdMob, all from ONE account.
+        Never tap your own live ads while testing.
+    -->
+
+    <!-- AdMob app ID (the one with a ~) -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+
+    <!-- Native ad units -->
+    <string name="ad_1_loading" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="ad_3_language" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="ad_4_intro_page_2" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="ad_5_intro_full" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="ad_6_intro_last" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="ad_7_home_large" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="ad_10_welcome_back" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+
+    <!-- App open ad unit -->
+    <string name="ad_2_opening" translatable="false">ca-app-pub-3940256099942544/9257395921</string>
+
+    <!-- Interstitial ad unit -->
+    <string name="ad_8_after_channel" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+
+    <!-- Banner ad units -->
+    <string name="ad_7_home_banner" translatable="false">ca-app-pub-3940256099942544/9214589741</string>
+    <string name="ad_9_category_banner" translatable="false">ca-app-pub-3940256099942544/9214589741</string>
+
+</resources>
