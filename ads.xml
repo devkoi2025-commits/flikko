@@ -28,5 +28,6 @@
     <!-- Banner ad units -->
     <string name="ad_7_home_banner" translatable="false">ca-app-pub-3940256099942544/9214589741</string>
     <string name="ad_9_category_banner" translatable="false">ca-app-pub-3940256099942544/9214589741</string>
+    <string name="ad_11_channel_banner" translatable="false">ca-app-pub-3940256099942544/9214589741</string>
 
 </resources>
