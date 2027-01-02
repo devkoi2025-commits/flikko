@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <!--
-        These are all Google's public TEST IDs. They only show test ads and earn nothing.
-        Before release, replace every one with your own from AdMob, all from ONE account.
-        Never tap your own live ads while testing.
-    -->
+    <!-- LIVE AdMob IDs, all from one account -->
 
     <!-- SWITCHES: type on or off -->
     <string name="show_ad_1_loading" translatable="false">on</string>
@@ -24,37 +20,37 @@
     <string name="show_ad_13_after_intro" translatable="false">on</string>
     <string name="show_ad_14_category_full" translatable="false">off</string>
     <string name="show_ad_15_tab_full" translatable="false">off</string>
-    <string name="repeat_intro" translatable="false">off</string>
+    <string name="repeat_intro" translatable="false">on</string>
 
     <!-- WAITING TIMES between full-screen ads -->
     <string name="minutes_between_channel_ads" translatable="false">3</string>
     <string name="seconds_between_tap_ads" translatable="false">60</string>
 
     <!-- AdMob app ID (the one with a ~) -->
-    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_app_id" translatable="false">ca-app-pub-6129187532841682~5238728890</string>
 
     <!-- Native ad units -->
-    <string name="ad_1_loading" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
-    <string name="ad_3_language" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
-    <string name="ad_4_intro_page_2" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
-    <string name="ad_5_intro_full" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
-    <string name="ad_6_intro_last" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
-    <string name="ad_7_home_large" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
-    <string name="ad_10_welcome_back" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
-    <string name="ad_12_second_full" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="ad_1_loading" translatable="false">ca-app-pub-6129187532841682/2612565556</string>
+    <string name="ad_3_language" translatable="false">ca-app-pub-6129187532841682/2612565556</string>
+    <string name="ad_4_intro_page_2" translatable="false">ca-app-pub-6129187532841682/2612565556</string>
+    <string name="ad_5_intro_full" translatable="false">ca-app-pub-6129187532841682/2612565556</string>
+    <string name="ad_6_intro_last" translatable="false">ca-app-pub-6129187532841682/2612565556</string>
+    <string name="ad_7_home_large" translatable="false">ca-app-pub-6129187532841682/2612565556</string>
+    <string name="ad_10_welcome_back" translatable="false">ca-app-pub-6129187532841682/2612565556</string>
+    <string name="ad_12_second_full" translatable="false">ca-app-pub-6129187532841682/2612565556</string>
 
     <!-- App open ad unit -->
-    <string name="ad_2_opening" translatable="false">ca-app-pub-3940256099942544/9257395921</string>
+    <string name="ad_2_opening" translatable="false">ca-app-pub-6129187532841682/1299483882</string>
 
     <!-- Interstitial ad unit -->
-    <string name="ad_8_after_channel" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
-    <string name="ad_13_after_intro" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
-    <string name="ad_14_category_full" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
-    <string name="ad_15_tab_full" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="ad_8_after_channel" translatable="false">ca-app-pub-6129187532841682/6669575070</string>
+    <string name="ad_13_after_intro" translatable="false">ca-app-pub-6129187532841682/6669575070</string>
+    <string name="ad_14_category_full" translatable="false">ca-app-pub-6129187532841682/6669575070</string>
+    <string name="ad_15_tab_full" translatable="false">ca-app-pub-6129187532841682/6669575070</string>
 
     <!-- Banner ad units -->
-    <string name="ad_7_home_banner" translatable="false">ca-app-pub-3940256099942544/9214589741</string>
-    <string name="ad_9_category_banner" translatable="false">ca-app-pub-3940256099942544/9214589741</string>
-    <string name="ad_11_channel_banner" translatable="false">ca-app-pub-3940256099942544/9214589741</string>
+    <string name="ad_7_home_banner" translatable="false">ca-app-pub-6129187532841682/8709627086</string>
+    <string name="ad_9_category_banner" translatable="false">ca-app-pub-6129187532841682/8709627086</string>
+    <string name="ad_11_channel_banner" translatable="false">ca-app-pub-6129187532841682/8709627086</string>
 
 </resources>
