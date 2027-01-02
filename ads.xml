@@ -18,12 +18,16 @@
     <string name="ad_6_intro_last" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
     <string name="ad_7_home_large" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
     <string name="ad_10_welcome_back" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="ad_12_second_full" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
 
     <!-- App open ad unit -->
     <string name="ad_2_opening" translatable="false">ca-app-pub-3940256099942544/9257395921</string>
 
     <!-- Interstitial ad unit -->
     <string name="ad_8_after_channel" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="ad_13_after_intro" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="ad_14_category_full" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="ad_15_tab_full" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
 
     <!-- Banner ad units -->
     <string name="ad_7_home_banner" translatable="false">ca-app-pub-3940256099942544/9214589741</string>
