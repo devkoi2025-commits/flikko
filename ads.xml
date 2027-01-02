@@ -7,6 +7,29 @@
         Never tap your own live ads while testing.
     -->
 
+    <!-- SWITCHES: type on or off -->
+    <string name="show_ad_1_loading" translatable="false">on</string>
+    <string name="show_ad_2_opening" translatable="false">on</string>
+    <string name="show_ad_3_language" translatable="false">on</string>
+    <string name="show_ad_4_intro_page_2" translatable="false">on</string>
+    <string name="show_ad_5_intro_full" translatable="false">on</string>
+    <string name="show_ad_6_intro_last" translatable="false">on</string>
+    <string name="show_ad_7_home_large" translatable="false">on</string>
+    <string name="show_ad_7_home_banner" translatable="false">on</string>
+    <string name="show_ad_8_after_channel" translatable="false">on</string>
+    <string name="show_ad_9_category_banner" translatable="false">on</string>
+    <string name="show_ad_10_welcome_back" translatable="false">on</string>
+    <string name="show_ad_11_channel_banner" translatable="false">on</string>
+    <string name="show_ad_12_second_full" translatable="false">off</string>
+    <string name="show_ad_13_after_intro" translatable="false">on</string>
+    <string name="show_ad_14_category_full" translatable="false">off</string>
+    <string name="show_ad_15_tab_full" translatable="false">off</string>
+    <string name="repeat_intro" translatable="false">off</string>
+
+    <!-- WAITING TIMES between full-screen ads -->
+    <string name="minutes_between_channel_ads" translatable="false">3</string>
+    <string name="seconds_between_tap_ads" translatable="false">60</string>
+
     <!-- AdMob app ID (the one with a ~) -->
     <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
 
